@@ -1,0 +1,29 @@
+{
+  "name": "ghl-lead-intake",
+  "version": "1.0.0",
+  "description": "Email-to-GHL lead intake pipeline using Claude AI for extraction",
+  "type": "module",
+  "main": "api/parse-lead.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build step for Vercel'",
+    "test": "node --test",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [
+    "ghl",
+    "lead-intake",
+    "email-parsing",
+    "claude-ai",
+    "vercel"
+  ],
+  "author": "CMG Home Loans",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "busboy": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
